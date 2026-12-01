@@ -2,6 +2,13 @@
 # yarn lockfile v1
 
 
+"@awesome.me/kit-26bddccc03@1.0.14":
+  version "1.0.14"
+  resolved "https://npm.fontawesome.com/@awesome.me/kit-26bddccc03/-/kit-26bddccc03-1.0.14.tgz#64491451e9b3c025d7af62db28f7cac65fb02fdd"
+  integrity sha512-XenWvDPCcn4iKsIf2HrPtreCZmUp5VLXKNx7F3eaic4FCRph1Myc8baf73DgJvJq0wZ/pBc9D40AVZQlLE4NFg==
+  dependencies:
+    "@fortawesome/fontawesome-common-types" "^6.7.2"
+
 "@esbuild/aix-ppc64@0.28.2":
   version "0.28.2"
   resolved "https://registry.yarnpkg.com/@esbuild/aix-ppc64/-/aix-ppc64-0.28.2.tgz#bf6e10303bcf2e7c686975fa52f937ec2728d8bc"
@@ -131,6 +138,11 @@
   version "0.28.2"
   resolved "https://registry.yarnpkg.com/@esbuild/win32-x64/-/win32-x64-0.28.2.tgz#b21affb804cc167c133d95f45b3a1dc1323b9a87"
   integrity sha512-5ebpxr3nWMzrL/rnUI755Jkuee0bHL/Gq0WTF9lvcpv73wAp5eu8MfBUgWK9bhWvZjj7yX8etf/8tI8Ney695g==
+
+"@fortawesome/fontawesome-common-types@^6.7.2":
+  version "6.7.2"
+  resolved "https://registry.yarnpkg.com/@fortawesome/fontawesome-common-types/-/fontawesome-common-types-6.7.2.tgz#7123d74b0c1e726794aed1184795dbce12186470"
+  integrity sha512-Zs+YeHUC5fkt7Mg1l6XTniei3k4bwG/yo3iFUtZWd/pMx9g3fdvkSK9E0FOC+++phXOka78uJcYb8JaFkW52Xg==
 
 "@hotwired/stimulus@^3.2.2":
   version "3.2.2"
