@@ -1,0 +1,7 @@
+// Sprockets resolves these URLs from its webfont load path and fingerprints them.
+$fa-font-path: '.';
+@import '@awesome.me/kit-26bddccc03/icons/scss/fontawesome';
+@import '@awesome.me/kit-26bddccc03/icons/scss/brands';
+@import '@awesome.me/kit-26bddccc03/icons/scss/light';
+@import '@awesome.me/kit-26bddccc03/icons/scss/regular';
+@import '@awesome.me/kit-26bddccc03/icons/scss/solid';

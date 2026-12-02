@@ -10,6 +10,7 @@ Custom implementation of [Blacklight](http://projectblacklight.org/) for The Nat
 
 * [Requirements](#requirements)
 * [Configuration](#configuration)
+    + [Font Awesome assets](#font-awesome-assets)
     + [Environment Variables](#environment-variables)
         - [Blacklight database](#blacklight-database)
         - [Solr](#solr)
@@ -149,6 +150,11 @@ These variables are mainly used in the `staging` or `production` environment.
     
     THUMBNAIL_SERVICE_API_BASE_URL - URL to the thumbnail service API base URL
 </details>
+
+### Font Awesome assets
+
+Font Awesome kit `26bddccc03` is installed through Yarn and served locally rather
+than loaded from Font Awesome's hosted service.
 
 ## Setup
 
