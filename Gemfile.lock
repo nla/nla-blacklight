@@ -147,14 +147,14 @@ GEM
     bindex (0.8.1)
     binding_of_caller (2.0.0)
       debug_inspector (>= 1.2.0)
-    blacklight (9.0.0)
+    blacklight (9.3.0)
       globalid
       i18n (>= 1.7.0)
       jbuilder (~> 2.7)
       kaminari (>= 0.15)
       ostruct (>= 0.3.2)
-      rails (>= 7.0, < 9)
-      view_component (>= 3.0, < 5.0)
+      rails (>= 7.2, < 9)
+      view_component (~> 4.0)
       zeitwerk
     blacklight-marc (9.0.0)
       blacklight (>= 7.11, < 10)
@@ -198,11 +198,11 @@ GEM
     concurrent-ruby (1.3.8)
     confstruct (1.1.0)
       hashie (>= 3.3, < 5)
-    connection_pool (3.0.2)
+    connection_pool (3.0.3)
     crack (1.0.1)
       bigdecimal
       rexml
-    crass (1.0.8)
+    crass (1.0.9)
     csl (2.5.0)
       forwardable (~> 1.3)
       namae (~> 1.2)
@@ -343,7 +343,7 @@ GEM
       activesupport (>= 7.0.0)
     jsbundling-rails (1.3.1)
       railties (>= 6.0.0)
-    json (3.1.0)
+    json (3.2.0)
     json-jwt (1.17.2)
       activesupport (>= 4.2)
       aes_key_wrap
@@ -487,7 +487,7 @@ GEM
       nio4r (~> 2.0)
     raabro (1.5.0)
     racc (1.8.1)
-    rack (3.2.8)
+    rack (3.2.9)
     rack-mini-profiler (5.0.0)
       rack (>= 1.2.0)
     rack-protection (4.2.2)
@@ -709,7 +709,7 @@ GEM
     uri (1.1.2)
     useragent (0.16.11)
     version_gem (1.1.17)
-    view_component (4.23.0)
+    view_component (4.25.0)
       actionview (>= 7.1.0)
       activesupport (>= 7.1.0)
       prism (>= 1.0)
@@ -772,7 +772,7 @@ DEPENDENCIES
   bento_search!
   better_errors
   binding_of_caller
-  blacklight (~> 9.0)
+  blacklight (~> 9.3)
   blacklight-marc (~> 9.0)
   blacklight_range_limit (~> 9.0)
   bootsnap
