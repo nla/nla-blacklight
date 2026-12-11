@@ -191,6 +191,7 @@ class CatalogController < ApplicationController
     config.add_show_field "format", label: "Format"
     config.add_show_field "form_of_work_tsim", label: "Form of work", helper_method: :list
     config.add_show_field "author_with_relator_ssim", label: "Author", helper_method: :author_search_list
+    config.add_show_field "also_titled_tsim", label: "Also Titled", helper_method: :list
     config.add_show_field "translated_title_ssim", label: "Translated Title"
     config.add_show_field "uniform_title_ssim", label: "Uniform Title"
     config.add_show_field "online_access", label: "Online Access", accessor: :online_access_urls, helper_method: :url_list
@@ -255,7 +256,6 @@ class CatalogController < ApplicationController
     config.add_show_field "occupation_ssim", label: "Occupation", helper_method: :occupation_search_list
     config.add_show_field "place_tsim", label: "Place", helper_method: :list
     config.add_show_field "additional_author_with_relator_ssim", label: "Other authors/contributors", helper_method: :other_author_search_list
-    config.add_show_field "also_titled_tsim", label: "Also Titled", helper_method: :list
     config.add_show_field "copyright_ssim", label: "Copyright Information", helper_method: :emphasized_list
     config.add_show_field "available_from_tsim", label: "Available From", helper_method: :unstyled_list
     config.add_show_field "acknowledgement_tsim", label: "Acknowledgement", helper_method: :unstyled_list
