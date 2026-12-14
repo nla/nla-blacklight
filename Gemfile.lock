@@ -17,8 +17,8 @@ GIT
 
 GIT
   remote: https://github.com/nla/nla-blacklight_common
-  revision: 20f89dc7648859f127446b425ca5c341d1fb70ef
-  tag: 0.3.9
+  revision: 2dcd95fc0283a56a0e911a3fa42cc822d80ccc0d
+  branch: main
   specs:
     nla-blacklight_common (0.3.9)
       activerecord-session_store (~> 2.0)
