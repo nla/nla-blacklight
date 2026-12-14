@@ -17,10 +17,10 @@ GIT
 
 GIT
   remote: https://github.com/nla/nla-blacklight_common
-  revision: 1b7a35a5237e8d0444a42d325b3306e0bd87b7e1
+  revision: 2dcd95fc0283a56a0e911a3fa42cc822d80ccc0d
   branch: main
   specs:
-    nla-blacklight_common (0.3.8)
+    nla-blacklight_common (0.3.9)
       activerecord-session_store (~> 2.0)
       annotaterb
       blacklight (>= 8.0.0, < 10)
