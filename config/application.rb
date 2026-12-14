@@ -29,7 +29,7 @@ if %w[development test].include? ENV["RAILS_ENV"]
 end
 
 module NlaBlacklight
-  VERSION = "4.7.0"
+  VERSION = "4.7.1"
 
   class Application < Rails::Application
     # Initialize configuration defaults for originally generated Rails version.
