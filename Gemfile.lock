@@ -17,7 +17,7 @@ GIT
 
 GIT
   remote: https://github.com/nla/nla-blacklight_common
-  revision: 2dcd95fc0283a56a0e911a3fa42cc822d80ccc0d
+  revision: 27bb7547a5b46aaaaa70d563553f9a9de92d0551
   branch: main
   specs:
     nla-blacklight_common (0.3.9)
