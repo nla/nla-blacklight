@@ -51,7 +51,7 @@ gem "jbuilder"
 
 # Use hiredis adapter for better performance than the "redis" gem
 gem "hiredis", "~> 0.6.3"
-gem "hiredis-client", "~> 0.30.0"
+gem "hiredis-client", "~> 0.31.0"
 
 # Use Redis adapter to run Action Cable in production
 gem "redis", "~> 5.4"
@@ -83,12 +83,12 @@ gem "stackprof", group: :development
 
 gem "blacklight", "~> 9.0"
 gem "blacklight-marc", "~> 9.0"
-gem "addressable", "~> 2.9"
+gem "addressable", "~> 2.10"
 # blacklight_advanced_search is no longer needed - Blacklight 9 has native advanced search
 gem "ebsco-eds", "~> 1.1"
 
 gem "email_validator", "~> 2.2"
-gem "phonelib", "~> 0.10.27"
+gem "phonelib", "~> 0.11.2"
 
 gem "nla-blacklight_common", git: "https://github.com/nla/nla-blacklight_common", branch: "main"
 gem "bento_search", git: "https://github.com/nla/bento_search.git", branch: "master"
@@ -153,5 +153,5 @@ group :test do
   gem "simplecov", "~> 1.1.1"
   gem "simplecov-json", "~> 0.2.3"
 
-  gem "mock_redis", "~> 0.55.0"
+  gem "mock_redis", "~> 0.56.0"
 end
